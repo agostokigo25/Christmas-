@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#ffffff">
+<title>KIGOTECH HUB | Christmas Wishes</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;500;600;700;800&family=Pacifico&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--purple:#7137c8;--gold:#e5ae25;--blue:#2586dc;--yellow:#ffd83d;--ink:#302544}
+*{box-sizing:border-box}body{margin:0;background:#fff;color:var(--ink);font-family:'Baloo 2',system-ui,sans-serif;min-height:100vh;overflow-x:hidden}
+main{min-height:100svh;display:grid;place-items:center;padding:24px 16px;position:relative;overflow:hidden;background:radial-gradient(circle at 12% 12%,#fff5b9 0 3%,transparent 18%),radial-gradient(circle at 90% 20%,#e9ddff 0 4%,transparent 23%),radial-gradient(circle at 80% 85%,#dff2ff 0 4%,transparent 24%),#fff}
+.balloons{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:0}
+.balloon{position:absolute;bottom:-130px;width:42px;height:54px;border-radius:50% 50% 46% 46%;opacity:.82;animation:rise linear infinite;box-shadow:inset -8px -7px 0 #00000012,0 7px 18px #00000012}
+.balloon:before{content:"";position:absolute;left:18px;bottom:-8px;border-left:5px solid transparent;border-right:5px solid transparent;border-top:9px solid currentColor}
+.balloon:after{content:"";position:absolute;left:21px;top:55px;height:65px;border-left:1px solid #b7a9c8}
+@keyframes rise{to{transform:translateY(-125vh) translateX(35px) rotate(9deg)}}
+.confetti{position:fixed;inset:0;pointer-events:none;z-index:1;overflow:hidden}
+.confetti i{position:absolute;top:-15px;width:7px;height:13px;animation:confettiFall linear infinite;opacity:.85}
+@keyframes confettiFall{to{transform:translateY(110vh) rotate(720deg)}}
+.card{position:relative;z-index:2;width:min(560px,100%);text-align:center;background:#ffffffed;border:2px solid #f0d98b;border-radius:28px;padding:clamp(22px,5vw,38px);box-shadow:0 18px 65px #7654a51c,0 3px 12px #e8c45c22}
+.brand{font-family:'Playfair Display',serif;color:var(--purple);font-weight:800;letter-spacing:.08em;font-size:1rem;margin:0}
+.sparkle{font-size:1.6rem;letter-spacing:.25em;margin:12px 0}
+h1{font-family:'Playfair Display',serif;font-size:clamp(2rem,8vw,3.1rem);line-height:1.1;margin:10px 0;color:var(--purple);text-shadow:2px 3px 0 #f5e7ff}
+.sub{font-size:1.02rem;color:#665a76;line-height:1.5;margin:10px auto 18px;max-width:440px}
+.gift{font-size:4.5rem;display:inline-block;filter:drop-shadow(0 8px 10px #e6b82d55);animation:bob 2s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-9px) rotate(5deg)}}
+button{border:0;border-radius:999px;padding:13px 23px;font:700 1rem 'Baloo 2',sans-serif;cursor:pointer;transition:.2s}
+button:hover{transform:translateY(-2px);filter:brightness(1.04)}
+.primary{background:linear-gradient(100deg,#7c42d4,#348fe0);color:#fff;box-shadow:0 8px 20px #7644c744}
+.secondary{background:#fff8dd;color:#79531a;border:1px solid #e9c45c}
+label{display:block;text-align:left;color:#6841a4;font-weight:700;margin:12px 0 5px}
+input{width:100%;border:1.5px solid #d9c8f2;background:#fff;border-radius:13px;padding:13px 14px;font:500 1rem 'Baloo 2',sans-serif;color:#342747;outline:none}
+input:focus{border-color:#8a58d2;box-shadow:0 0 0 3px #8a58d222}
+.form{text-align:left;margin:18px auto;max-width:420px}.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.hidden{display:none!important}.wish{font-size:clamp(1.02rem,3vw,1.2rem);line-height:1.55;color:#51445f;margin:16px auto;max-width:440px}
+.to{font-family:Pacifico,cursive;color:#2784d5;font-size:clamp(1.7rem,6vw,2.5rem);margin:12px 0}
+.from{font-family:Pacifico,cursive;color:#7a42c8;font-size:1.45rem;margin:16px 0}
+.credits{margin-top:24px;padding-top:16px;border-top:1px dashed #e4d5a9;color:#756b7e;font-size:.84rem}
+.credits strong{display:block;font-family:'Playfair Display',serif;color:#8a5a17;font-size:1rem;letter-spacing:.04em}
+.fb{display:inline-flex;align-items:center;gap:8px;color:#2474cf;text-decoration:none;font-weight:800;margin-top:8px}
+.fb svg{width:21px;height:21px;fill:#1877f2}
+.actions{display:flex;flex-wrap:wrap;justify-content:center;gap:9px;margin-top:18px}
+.tiny{font-size:.78rem;color:#95899f;margin-top:13px}
+@media(max-width:460px){.row{grid-template-columns:1fr}.card{border-radius:23px}.actions button{width:100%}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="balloons" id="balloons"></div><div class="confetti" id="confetti"></div>
+<main>
+<section class="card" id="intro">
+ <p class="brand">✨ KIGOTECH HUB ✨</p>
+ <div class="sparkle">🎈 💛 🎉 💜 🎈</div>
+ <h1>Hey! A little<br>Christmas surprise!</h1>
+ <p class="sub">Someone deserves a smile today. Let's make their Christmas extra special. 🎄</p>
+ <div class="gift">🎁</div><br>
+ <button class="primary" id="start">OPEN YOUR SURPRISE ✨</button>
+ <div class="credits"><strong>Created by SE Agostino Ositu</strong><a class="fb" href="https://www.facebook.com/profile.php?id=61585237627716" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M24 12.073C24 5.405 18.627 0 12 0S0 5.405 0 12.073C0 18.1 4.388 23.18 10.125 24v-8.437H7.078v-3.49h3.047V9.413c0-3.025 1.792-4.697 4.533-4.697 1.313 0 2.686.236 2.686.236v2.97h-1.513c-1.49 0-1.955.93-1.955 1.885v2.266h3.328l-.532 3.49h-2.796V24C19.612 23.18 24 18.1 24 12.073z"/></svg>Follow on Facebook</a></div>
+</section>
+<section class="card hidden" id="formCard">
+ <p class="brand">KIGOTECH HUB 🎄</p><h1>Who are we surprising?</h1>
+ <p class="sub">Add two names and we'll make a sweet little wish for your person. 💛</p>
+ <div class="form">
+  <div class="row"><div><label for="sender">Your name</label><input id="sender" maxlength="35" placeholder="Your name"></div><div><label for="friend">Friend's name</label><input id="friend" maxlength="35" placeholder="Their name"></div></div>
+ </div>
+ <button class="primary" id="make">MAKE THE WISH 🎉</button>
+ <div class="credits"><strong>Created by SE Agostino Ositu</strong></div>
+</section>
+<section class="card hidden" id="wishCard">
+ <p class="brand">✨ KIGOTECH HUB ✨</p><div class="sparkle">🎈 🎄 🎉 💛 🎊</div>
+ <h1>Merry Christmas<br>& Happy New Year!</h1>
+ <div class="to" id="to">Dear friend!</div>
+ <p class="wish" id="message"></p>
+ <div class="from" id="from"></div>
+ <div class="credits"><strong>Created by SE Agostino Ositu</strong><a class="fb" href="https://www.facebook.com/profile.php?id=61585237627716" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M24 12.073C24 5.405 18.627 0 12 0S0 5.405 0 12.073C0 18.1 4.388 23.18 10.125 24v-8.437H7.078v-3.49h3.047V9.413c0-3.025 1.792-4.697 4.533-4.697 1.313 0 2.686.236 2.686 1.885v2.266h3.328l-.532 3.49h-2.796V24C19.612 23.18 24 18.1 24 12.073z"/></svg>Follow Agostino on Facebook</a></div>
+ <div class="actions"><button class="primary" id="again">MAKE ANOTHER WISH</button><button class="secondary" id="share">SHARE 💌</button></div>
+ <p class="tiny">Spreading Love • Sharing Hope • Connecting Hearts</p>
+</section>
+</main>
+<script>
+const balloonColors=['#8b55d7','#e7b82e','#3196e8','#ffdf42','#e879a8','#48b99b'];
+const balloonLayer=document.getElementById('balloons');
+for(let i=0;i<18;i++){const b=document.createElement('span');b.className='balloon';b.style.left=Math.random()*100+'%';b.style.background=balloonColors[i%balloonColors.length];b.style.color=balloonColors[i%balloonColors.length];b.style.animationDuration=(13+Math.random()*16)+'s';b.style.animationDelay=(-Math.random()*25)+'s';b.style.transform=`scale(${.65+Math.random()*.65})`;balloonLayer.appendChild(b)}
+const confetti=document.getElementById('confetti');
+for(let i=0;i<45;i++){const p=document.createElement('i');p.style.left=Math.random()*100+'%';p.style.background=balloonColors[i%balloonColors.length];p.style.animationDuration=(8+Math.random()*12)+'s';p.style.animationDelay=(-Math.random()*18)+'s';p.style.transform=`rotate(${Math.random()*180}deg)`;confetti.appendChild(p)}
+const ids=['intro','formCard','wishCard'];function show(id){ids.forEach(x=>document.getElementById(x).classList.toggle('hidden',x!==id))}
+const wishes=[
+ name=>`I hope your Christmas is full of laughter, sweet moments and people who make you happy, ${name}. May 2027 bring fresh chances, big smiles and lovely surprises. Keep shining! ✨`,
+ name=>`Sending you a pocketful of joy this Christmas, ${name}! May your days feel lighter, your dreams feel closer and the new year bring you beautiful reasons to smile. 💛`,
+ name=>`Hey ${name}! Wishing you good vibes, warm hugs and happy memories this festive season. May 2027 be kind to you and full of wonderful new beginnings. 🎉`,
+ name=>`May your Christmas sparkle with happiness, ${name}, and may the year ahead bring peace, progress, good health and plenty of moments worth celebrating. You deserve the best! 💜`,
+ name=>`A little reminder this Christmas, ${name}: you are appreciated. Keep believing in yourself, keep smiling and may 2027 open amazing doors for you. Happy holidays! 🎄`
+];
+let sender='',friend='';
+document.getElementById('start').onclick=()=>show('formCard');
+document.getElementById('make').onclick=()=>{
+ sender=document.getElementById('sender').value.trim();friend=document.getElementById('friend').value.trim();
+ if(!sender||!friend){alert('Please enter both names first 😊');return}
+ document.getElementById('to').textContent='Dear '+friend+'!';document.getElementById('from').textContent='With love, '+sender+' 💛';
+ document.getElementById('message').textContent=wishes[Math.floor(Math.random()*wishes.length)](friend);
+ show('wishCard');window.scrollTo({top:0,behavior:'smooth'});
+};
+document.getElementById('again').onclick=()=>show('formCard');
+document.getElementById('share').onclick=async()=>{
+ const text=`🎄 Merry Christmas & Happy New Year, ${friend}! 💛\n\n${document.getElementById('message').textContent}\n\nWith love, ${sender}.\n\n✨ KIGOTECH HUB | Created by SE Agostino Ositu`;
+ if(navigator.share){try{await navigator.share({title:'A Christmas wish for you',text})}catch(e){}}
+ else{window.open('https://wa.me/?text='+encodeURIComponent(text),'_blank','noopener')}
+};
+</script>
+</body>
+</html>
